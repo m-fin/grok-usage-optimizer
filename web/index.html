@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Grok Usage Optimizer</title>
+    <meta name="description" content="Track weekly Grok usage, stretch routines, and find official ways to get more usage.">
+    <meta property="og:title" content="Usage Optimizer">
+    <meta property="og:image" content="/og.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="hero">
+      <p class="eyebrow">Unofficial helper · official sources only</p>
+      <h1>Grok Usage Optimizer</h1>
+      <p class="lede">See where your weekly usage goes, make routines cheaper, and find legitimate ways to get more usage across Grok, Grok Bot, and Grok Build.</p>
+      <p id="disclaimer" class="disclaimer">Loading the official-source notes…</p>
+    </header>
+
+    <nav class="tabs" aria-label="Tools">
+      <button type="button" data-tab="usage" aria-selected="true">Track usage</button>
+      <button type="button" data-tab="routines" aria-selected="false">Optimize routines</button>
+      <button type="button" data-tab="more" aria-selected="false">Find more usage</button>
+      <button type="button" data-tab="build" aria-selected="false">Grok Build tips</button>
+    </nav>
+
+    <main>
+      <section data-panel="usage">
+        <h2>Track usage</h2>
+        <p>Paste the weekly usage report from Grok Bot or your dashboard. Include the weekly percent, the reset time, and each bot or routine share.</p>
+        <label class="stack">Usage report
+          <textarea id="usage-input" rows="9" spellcheck="false"></textarea>
+        </label>
+        <div class="actions">
+          <button type="button" id="fill-sample">Fill a sample report</button>
+        </div>
+        <div id="usage-result" class="result" aria-live="polite"></div>
+      </section>
+
+      <section data-panel="routines" hidden>
+        <h2>Optimize routines</h2>
+        <p>Enter each routine’s cron schedule. The helper estimates runs per week and suggests cheaper options, with the trade-off for each.</p>
+        <div class="cron-try">
+          <label>Try one schedule
+            <input id="cron-input" value="0 8 * * 1-5" spellcheck="false">
+          </label>
+          <button type="button" id="cron-try">Estimate runs per week</button>
+          <p id="cron-result" class="hint"></p>
+        </div>
+        <div id="routine-list"></div>
+        <div class="actions">
+          <button type="button" id="add-routine">Add a routine</button>
+          <button type="button" id="optimize-routines">Suggest cheaper schedules</button>
+        </div>
+        <div id="routine-result" class="result" aria-live="polite"></div>
+      </section>
+
+      <section data-panel="more" hidden>
+        <h2>Find more usage</h2>
+        <div id="find-more"></div>
+      </section>
+
+      <section data-panel="build" hidden>
+        <h2>Grok Build tips</h2>
+        <p>Cloud agents spend usage while they work. These habits keep more of the weekly pool for the jobs that matter.</p>
+        <div id="tips"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Always confirm plans, credits, and referral rules on <a href="https://grok.com">grok.com</a> and <a href="https://docs.grok.com/llms.txt">docs.grok.com</a>. This project is not affiliated with SpaceXSI.</p>
+    </footer>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

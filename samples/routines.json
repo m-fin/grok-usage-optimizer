@@ -1,0 +1,24 @@
+{
+  "routines": [
+    {
+      "name": "Starship tracker",
+      "cron": "*/15 * * * *",
+      "kind": "poll"
+    },
+    {
+      "name": "Inbox helper",
+      "cron": "0 * * * *",
+      "kind": "schedule"
+    },
+    {
+      "name": "Nightly digest",
+      "cron": "0 8 * * *",
+      "kind": "schedule"
+    },
+    {
+      "name": "Standup notes",
+      "cron": "0 8 * * 1-5",
+      "kind": "schedule"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "disclaimer": "This helper is unofficial. Plans, credits, referral rewards, and limits change. Do not treat any number here as a promise. Check the live official pages before you buy, upgrade, or invite anyone.",
+  "title_find_more": "Find more usage the official way",
+  "title_build": "Grok Build cloud-agent tips that save usage",
+  "no_tricks": "Stay above board. Use only official referral or invite programs, documented plan options, prepaid credits, and settings in your own account. Do not open extra accounts, invent referrals, share logins, or follow unofficial promo codes.",
+  "sources": [
+    {"label": "Docs index", "url": "https://docs.grok.com/llms.txt"},
+    {"label": "Grok home", "url": "https://grok.com"},
+    {"label": "Pricing", "url": "https://grok.com/pricing"},
+    {"label": "Dashboard usage", "url": "https://grok.com/dashboard"},
+    {"label": "Referral program", "url": "https://docs.grok.com/x-subscription/referral-program"},
+    {"label": "Usage limits", "url": "https://docs.grok.com/x-subscription/usage-limits"},
+    {"label": "Prepaid credits", "url": "https://docs.grok.com/x-subscription/prepaid-balance"},
+    {"label": "Grok Bot routines", "url": "https://docs.grok.com/grok-bot/skills-routines-and-automations"}
+  ],
+  "find_more": [
+    {
+      "heading": "1. Read your live usage first",
+      "body": "On The X Subscription, paid seats share one weekly pool across eligible Grok, Grok Bot, and Grok Build first-party usage. Open Usage on grok.com/dashboard to see how much is used and when it resets. Unused included usage does not roll over.",
+      "url": "https://docs.grok.com/x-subscription/usage-limits"
+    },
+    {
+      "heading": "2. Prefer first-party models for included usage",
+      "body": "Official Grok Build docs say first-party models draw from the included pool. Third-party models in Grok Build are Additional Usage and use prepaid credit from the first request. If you see a buy-credits message while weekly usage is still under 100%, switch the model picker to a first-party model or check prepaid credit.",
+      "url": "https://docs.grok.com/build/agents-window/help/models-and-usage/usage-limits"
+    },
+    {
+      "heading": "3. Compare plans on the official pricing page",
+      "body": "Higher paid tiers include a larger weekly pool. Grok Bot is included on some plans and not others. Plan names, included usage, and who can use Cloud Agents can change, so compare on grok.com/pricing instead of relying on a screenshot or an old blog post.",
+      "url": "https://grok.com/pricing"
+    },
+    {
+      "heading": "4. Use the official referral or invite program if you are eligible",
+      "body": "Grok Bot documents a Refer friends program. Eligibility, reward, region, and monthly caps are set by the official terms and can change or pause. Find your link in Grok Bot or at grok.com/dashboard/referrals, then read the current terms before you share it. A purchase through the App Store or Google Play may not count. Team and some legacy plans may be ineligible.",
+      "url": "https://docs.grok.com/x-subscription/referral-program"
+    },
+    {
+      "heading": "5. Buy prepaid credits or turn on extra usage if you choose to pay",
+      "body": "After the weekly pool is used, The X Subscription can continue from prepaid top-up credit. Auto Top-up stays off until you enable it. A monthly additional usage limit is a separate spending cap. On some legacy plans the extra path is called on-demand usage. Manage this at grok.com/dashboard/billing.",
+      "url": "https://docs.grok.com/x-subscription/prepaid-balance"
+    },
+    {
+      "heading": "6. Look for official credit grants, resets, or promotions",
+      "body": "Billing pages can show Credit grants from promotions, and Grok Bot can list usage limit resets you already have. If a promotion is real, it will appear in your account or on an official grok.com / docs.grok.com page. This tool does not publish promo codes.",
+      "url": "https://docs.grok.com/x-subscription/prepaid-balance"
+    },
+    {
+      "heading": "7. Data-sharing or training options",
+      "body": "Only use a data-sharing or training setting if your official account privacy page offers it. This project does not know of a documented program that trades personal data for extra Grok usage. If a setting is missing from grok.com or the product settings, treat outside offers as unofficial.",
+      "url": "https://docs.grok.com/developers/faq/security"
+    },
+    {
+      "heading": "8. Pause expensive routines before you upgrade",
+      "body": "Grok Bot docs say each routine run spends usage. An hourly schedule, a short interval, or a Slack trigger on a busy channel can use a week of usage quickly. Pause routines you do not need, widen schedules, and narrow triggers before you raise a plan or a spending cap.",
+      "url": "https://docs.grok.com/grok-bot/skills-routines-and-automations"
+    }
+  ],
+  "save_usage": [
+    "Ask for a smaller result: one bug, one file, one decision, not the whole project.",
+    "Paste the few pages or files that matter instead of asking the Bot to read a huge folder.",
+    "Batch related questions into one clear message.",
+    "Reuse a Page or a saved skill instead of asking for a brand-new report every time.",
+    "Test a skill once in chat before you turn it into a frequent routine.",
+    "Keep routine triggers narrow: one channel, one repo, one sender, or one phrase.",
+    "Use first-party models when you want the work to draw from included weekly usage.",
+    "Follow up on the same Grok Build agent instead of launching a fresh one for every small fix."
+  ],
+  "build_tips": [
+    {
+      "title": "Scope tasks tightly",
+      "body": "Give one outcome, the files that matter, and how to tell it is done. A tight task uses fewer steps than 'rebuild everything and also research competitors.'",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/best-practices"
+    },
+    {
+      "title": "Reuse agents",
+      "body": "Send a follow-up on the same cloud agent so it keeps the repo, branch, and earlier findings. Starting over throws that context away and spends usage again.",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent"
+    },
+    {
+      "title": "Avoid relaunching",
+      "body": "If a run is still working, wait or steer it. Relaunching the same job creates a second agent that repeats setup, clone, and exploration.",
+      "url": "https://docs.grok.com/build/agents-window/guides/cloud-agents"
+    },
+    {
+      "title": "Set up the environment once",
+      "body": "A prepared Cloud Agent environment with install steps, secrets, and a way to run tests helps the agent finish without wandering. Wandering costs usage.",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/setup"
+    },
+    {
+      "title": "Put standing instructions in the repo",
+      "body": "AGENTS.md, skills, and rules give the agent the context it would otherwise rediscover on every run.",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/best-practices"
+    },
+    {
+      "title": "Pick the model with usage in mind",
+      "body": "On current plans, first-party models draw from the included weekly pool. Third-party models use prepaid credit. Larger context windows can increase token usage. Check the live usage page after a heavy run.",
+      "url": "https://docs.grok.com/build/agents-window/help/models-and-usage/usage-limits"
+    },
+    {
+      "title": "Archive finished cloud agents",
+      "body": "Plans can cap how many cloud agents run at once. Archive agents you are done with so a new needed run can start.",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent"
+    }
+  ]
+}
