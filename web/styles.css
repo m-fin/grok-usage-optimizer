@@ -1,0 +1,89 @@
+:root {
+  --bg: #f4efe6;
+  --ink: #1d1a16;
+  --muted: #5c564c;
+  --card: #fffaf2;
+  --line: #d9d0c1;
+  --accent: #0f6b4c;
+  --accent-ink: #ffffff;
+  --top: #8a3b12;
+  --bar: #d7efe4;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+.hero, main, footer, .tabs {
+  width: min(920px, calc(100% - 32px));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero { padding: 32px 0 8px; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.78rem; color: var(--muted); margin: 0 0 8px; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 8px; }
+.lede { font-size: 1.15rem; max-width: 42rem; }
+.disclaimer, .hint, footer { color: var(--muted); }
+.disclaimer { background: var(--card); border: 1px solid var(--line); padding: 12px 14px; }
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px auto;
+}
+.tabs button, .actions button, .cron-try button {
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  padding: 10px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+.tabs button[aria-selected="true"], .actions button#optimize-routines {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
+main { padding-bottom: 48px; }
+h2 { margin-top: 0; }
+.stack, .routine label, .cron-try label { display: grid; gap: 6px; margin: 12px 0; }
+textarea, input, select {
+  font: inherit;
+  padding: 10px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  width: 100%;
+}
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 20px; }
+.result, .card, .routine {
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 14px;
+  margin: 12px 0;
+}
+.rank { padding-left: 20px; }
+.row-head { display: flex; justify-content: space-between; gap: 8px; }
+.top { color: var(--top); }
+.bar { height: 10px; background: var(--bar); margin: 6px 0 12px; }
+.bar span { display: block; height: 100%; background: var(--accent); }
+.routine { display: grid; gap: 4px; }
+.linkish { justify-self: start; background: none; border: 0; color: var(--top); padding: 0; cursor: pointer; font: inherit; }
+.suggestion { border-top: 1px solid var(--line); padding-top: 8px; margin-top: 8px; }
+code { font-family: ui-monospace, Consolas, monospace; }
+a { color: var(--accent); }
+footer { padding: 0 0 32px; }
+
+@media (max-width: 640px) {
+  .hero { padding-top: 20px; }
+  .tabs button { flex: 1 1 140px; }
+}

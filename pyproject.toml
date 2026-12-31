@@ -1,0 +1,16 @@
+[project]
+name = "grok-usage-optimizer"
+version = "0.1.0"
+description = "Track, stretch, and find more usage across Grok, Grok Bot, and Grok Build."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+grok-usage-optimizer = "grok_usage_optimizer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["grok_usage_optimizer*"]
+
+[tool.setuptools.package-data]
+grok_usage_optimizer = ["data/*.json"]
